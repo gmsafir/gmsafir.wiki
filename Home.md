@@ -1,7 +1,7 @@
 # Installing GmSAFIR  
 
 
-GmSAFIR is an open-source software, developed in Python, running on a single core in a single thread, and consisting of only one script: gmsafir.py. It is based on the [development API](https://gmsh.info/doc/texinfo/gmsh.html#Gmsh-API) of the [GMSH software](https://gmsh.info/). It allows creation of input files for the [SAFIR model](https://www.uee.uliege.be/cms/c_6331644/en/safir).
+GmSAFIR is an open-source software, developed in Python, running on a single core in a single thread, and consisting of only one script: gmsafir.py. It is based on the [development API](https://gmsh.info/doc/texinfo/gmsh.html#Gmsh-API) of the [GMSH software](https://gmsh.info/). It allows creation of input files for the [SAFIR software](https://www.uee.uliege.be/cms/c_6331644/en/safir).
 
 Apart from classical packages already found in any Python configuration, it requires additional packages:
 * numpy
@@ -26,7 +26,7 @@ GmSAFIR manipulates GMSH and its GUI through the GMSH-API, so that a user can:
 * build or import its geometry via GMSH GUI;
 * attribute thermo-mechanical properties for SAFIR use (via clickable geometry elements in the GUI);
 * mesh the geometry into Finite Elements (F.E.) ;
-* create the SAFIR file.
+* create the SAFIR input file.
 
 [ Here a link to the detailed User Manual ]  
 [Some tutorials](https://www.youtube.com/channel/UC0E-fNxuxk0pQORHy89Lw6g/videos) can be visualized to illustrate the details below.
